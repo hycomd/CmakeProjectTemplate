@@ -1,0 +1,21 @@
+###############################################################################
+# Set default behavior to automatically normalize line endings.
+###############################################################################
+* text=auto
+
+# 源码统一使用 LF（CMake/C++ 在 Windows 下对 LF 兼容良好）
+*.cpp   text eol=lf
+*.h     text eol=lf
+*.hpp   text eol=lf
+*.txt   text eol=lf
+*.cmake text eol=lf
+
+# CMakeSettings.json / json 走默认
+*.json  text eol=crlf
+
+# 二进制产物显式标记
+*.exe   binary
+*.dll   binary
+*.pdb   binary
+*.a     binary
+*.lib   binary
